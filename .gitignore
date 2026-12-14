@@ -1,0 +1,11 @@
+.env
+data/
+.venv/
+__pycache__/
+
+.env*
+!.env.example
+data/
+*.zip
+__pycache__/
+.venv/
